@@ -1,0 +1,71 @@
+/* Full Page */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  font-family: Arial, sans-serif;
+}
+
+/* Card */
+.counter-card {
+  background: #fff;
+  padding: 35px;
+  width: 320px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Heading */
+.counter-card h1 {
+  font-size: 56px !important;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Counter */
+.counter-value {
+  font-size: 50px;
+  color: #4a4aff;
+  margin: 20px 0;
+}
+
+/* Buttons */
+.button-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+/* Common Button */
+.btn {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Individual Colors */
+.increment {
+  background: #28a745;
+}
+
+.decrement {
+  background: #dc3545;
+}
+
+.reset {
+  background: #ff9800;
+}
+
+/* Hover Effect */
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
